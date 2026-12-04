@@ -76,6 +76,12 @@ section h2{font-size:clamp(30px,4vw,42px);margin:8px 0 14px}
 .agents{background:var(--cream);border-left:5px solid var(--gold);padding:26px 28px}
 .agents h3{font-size:28px;margin-bottom:10px}
 .agents p{margin:0 0 10px;color:var(--grey)}
+.vl{background:#fff;border:1px solid var(--line);border-top:5px solid var(--navy);padding:26px 28px}
+.vl h3{font-size:28px;margin-bottom:10px}
+.vl p{margin:0 0 10px;color:var(--grey)}
+.vl ul{margin:8px 0 12px;padding-left:20px;color:var(--grey);font-size:16px}
+.vl li{margin:4px 0}
+.vl b{color:var(--navy)}
 .phases{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
 .phase{border-top:5px solid var(--gold);padding-top:14px}
 .phase h3{font-family:Inter,sans-serif;font-size:18px;font-weight:600}
@@ -219,12 +225,25 @@ footer p{margin:0 0 6px;max-width:860px}
 </section>
 
 <section id="agents">
-  <div class="wrap">
+  <div class="wrap two" style="align-items:start">
     <div class="agents">
       <div class="kicker">Signature lab</div>
       <h3>AI Agents in Practice</h3>
       <p>Build an AI agent that runs on a local model, then lock it in a sandbox. Watch it get blocked, allow one website, then revoke it.</p>
       <p>You see first-hand why an agent needs boundaries, and how to set them.</p>
+    </div>
+    <div class="vl">
+      <div class="kicker">Across every group</div>
+      <h3>Vision and Language Models</h3>
+      <p>Whichever group you join, your project can use models that understand images and text together, running on the Center hardware.</p>
+      <ul>
+        <li><b>Healthcare:</b> answering questions about medical images, with expert review</li>
+        <li><b>Biotechnology:</b> searching microscopy images and lab notes together</li>
+        <li><b>AgriTech:</b> diagnosing crop problems from field photos and farmer questions</li>
+        <li><b>Cybersecurity:</b> spotting phishing pages from screenshots and text</li>
+        <li><b>Geospatial:</b> asking questions about satellite imagery in plain language</li>
+      </ul>
+      <p class="foot">Example ideas, not a fixed list.</p>
     </div>
   </div>
 </section>
