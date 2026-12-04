@@ -69,6 +69,7 @@ section h2{font-size:clamp(30px,4vw,42px);margin:8px 0 14px}
 .foot{font-size:14px;color:#4b5563;margin:0}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:48px}
 .tracks{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.tracks small{display:block;font-weight:400;color:#4b5563;font-size:14px;margin-top:2px}
 .tracks li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:13px 0;border-bottom:1px solid var(--line);font-weight:600}
 .pill{display:inline-block;border:1px solid var(--navy);border-radius:999px;padding:1px 11px;font-size:13px;font-weight:600;letter-spacing:.04em;color:var(--navy);white-space:nowrap;background:#fff}
 .pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
@@ -78,7 +79,12 @@ section h2{font-size:clamp(30px,4vw,42px);margin:8px 0 14px}
 .phases{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
 .phase{border-top:5px solid var(--gold);padding-top:14px}
 .phase h3{font-family:Inter,sans-serif;font-size:18px;font-weight:600}
-.phase p{margin:8px 0 0;color:var(--grey);font-size:16px}
+.phase ul{margin:10px 0 0;padding-left:20px;color:var(--grey);font-size:16px}
+.phase li{margin:3px 0}
+.how{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.how div{background:#fff;border:1px solid var(--line);border-top:4px solid var(--gold);padding:16px 18px}
+.how b{display:block;color:var(--navy);margin-bottom:4px}
+.how span{color:var(--grey);font-size:15px}
 .earn{border:1px solid var(--line);border-left:5px solid var(--gold);padding:20px 26px;background:#fff;font-size:18px}
 .earn b{color:var(--navy)}
 details{border-bottom:1px solid var(--line);padding:16px 0}
@@ -104,6 +110,7 @@ footer p{margin:0 0 6px;max-width:860px}
  .hw{grid-template-columns:1fr 1fr}.hw .photo{grid-column:1/-1}
  .two{grid-template-columns:1fr;gap:34px}
  .phases{grid-template-columns:1fr}
+ .how,.how[style]{grid-template-columns:1fr !important}
  .dates .wrap{grid-template-columns:1fr}
  .dates .d+.d{border-left:0;border-top:3px solid var(--gold);padding-left:0}
  nav.bar .apply{margin-left:0}
@@ -185,12 +192,13 @@ footer p{margin:0 0 6px;max-width:860px}
       <h2>Pick a domain</h2>
       <p class="sub" style="margin-bottom:22px">Each track pairs a field with a community of practice you can follow beyond the cohort.</p>
       <ul class="tracks">
-        <li>Healthcare <span class="pill">SIGAI</span></li>
-        <li>Biotechnology <span class="pill">SIGBio</span></li>
-        <li>AgriTech <span class="pill">SIGKDD</span></li>
-        <li>Cybersecurity <span class="pill">SIGSAC</span></li>
-        <li>Geospatial and Earth Observation <span class="pill">SIGSPATIAL</span></li>
+        <li><div>Healthcare<small>Lead: Dr. Vaishnavi V Kulkarni</small></div><span class="pill">SIGAI</span></li>
+        <li><div>Biotechnology<small>Lead: Dr. Sharon Christa, with the Department of Biotechnology</small></div><span class="pill">SIGBio</span></li>
+        <li><div>AgriTech<small>Lead: Dr. Vaishnavi V Kulkarni</small></div><span class="pill">SIGKDD</span></li>
+        <li><div>Cybersecurity<small>Lead: Dr. Raman Saurabh</small></div><span class="pill">SIGSAC</span></li>
+        <li><div>Geospatial and Earth Observation<small>Lead: Dr. Vaishnavi V Kulkarni</small></div><span class="pill">SIGSPATIAL</span></li>
       </ul>
+      <p class="foot" style="margin-top:14px">Healthcare, AgriTech, Cybersecurity and Geospatial run within the Amity School of Engineering and Technology. Biotechnology runs with the Department of Biotechnology.</p>
     </div>
     <div>
       <div class="kicker">Special Interest Groups</div>
@@ -218,11 +226,21 @@ footer p{margin:0 0 6px;max-width:860px}
   <div class="wrap">
     <div class="kicker">12 weeks, three phases</div>
     <h2>From first login to demo day</h2>
-    <p class="sub">A common core for everyone, then a flagship project in your track.</p>
+    <p class="sub">Training needs are mapped by 30 December. Training starts in the first week of January, followed by the project phase. Cohort 1 closes with the project demo on 30 March.</p>
     <div class="phases">
-      <div class="phase"><h3>Weeks 1 to 2 &middot; Onboarding</h3><p>Access rules, SSH, Git, Python environments, skills baseline.</p></div>
-      <div class="phase"><h3>Weeks 3 to 6 &middot; Common core</h3><p>GPUs and HPC, PyTorch, edge AI, AI ethics, AI agents.</p></div>
-      <div class="phase"><h3>Weeks 7 to 12 &middot; Track project</h3><p>Flagship project, fortnightly reviews, demo day on 30 March.</p></div>
+      <div class="phase"><h3>Weeks 1 to 2 &middot; Onboarding</h3>
+        <ul><li>Access rules for the shared systems</li><li>SSH, the terminal and Git</li><li>Python environments</li><li>Skills baseline, so training matches where you are</li></ul></div>
+      <div class="phase"><h3>Weeks 3 to 6 &middot; Common core</h3>
+        <ul><li>GPUs and high-performance computing</li><li>PyTorch on the DGX Spark</li><li>Edge AI</li><li>AI ethics</li><li>AI agents and sandboxing</li></ul></div>
+      <div class="phase"><h3>Weeks 7 to 12 &middot; Track project</h3>
+        <ul><li>A flagship project in your track, with a track lead</li><li>Fortnightly reviews</li><li>Demo day on 30 March</li></ul></div>
+    </div>
+    <h3 style="font-size:24px;margin:44px 0 14px">How you will work</h3>
+    <div class="how">
+      <div><b>Your own account</b><span>You get your own login on a shared DGX Spark, so you work on real hardware, not a simulator.</span></div>
+      <div><b>Isolated environments</b><span>Each project runs in its own Python environment, so installs never collide with other students.</span></div>
+      <div><b>Code in Git</b><span>Work lives in a private GitHub repository, so your project is a record you can show.</span></div>
+      <div><b>Long runs stay alive</b><span>Training jobs keep running in a terminal session even if your laptop sleeps.</span></div>
     </div>
   </div>
 </section>
@@ -231,7 +249,13 @@ footer p{margin:0 0 6px;max-width:860px}
   <div class="wrap">
     <div class="kicker">What you earn</div>
     <h2>Work that counts</h2>
-    <p class="earn">Projects can be mapped to university research experience.</p>
+    <p class="sub">Your cohort project can be mapped to university credit in the way that fits your programme.</p>
+    <div class="how" style="grid-template-columns:repeat(3,1fr)">
+      <div><b>Research experience</b><span>Projects can be mapped to university research experience.</span></div>
+      <div><b>Product development experience</b><span>A working prototype built on the Center hardware can count as product development work.</span></div>
+      <div><b>Capstone project</b><span>If you complete the required total hours, the project can be mapped to your capstone.</span></div>
+    </div>
+    <p class="foot" style="margin-top:16px">Mapping is subject to approval by your department.</p>
   </div>
 </section>
 
@@ -242,9 +266,10 @@ footer p{margin:0 0 6px;max-width:860px}
     <div style="max-width:820px;margin-top:18px">
       <details><summary>When do I apply?</summary><p>Applications are open from 8 to 15 December 2026.</p></details>
       <details><summary>When does it start and end?</summary><p>Training needs are mapped by 30 December. The cohort starts on 1 January 2027 with a week of training, followed by the project phase. Cohort 1 ends with the project demo on 30 March 2027.</p></details>
+      <details><summary>What does "training needs mapped" mean?</summary><p>After applications close, the current skills of each applicant are reviewed so that training in the first weeks matches what the cohort needs. This is done by 30 December.</p></details>
       <details><summary>How many students?</summary><p>25 students, so every group gets real time on the hardware.</p></details>
       <details><summary>Is the 5 PFLOPS figure one big machine?</summary><p>No. It is the theoretical FP4 figure with sparsity across five separate systems, up to 1 petaFLOP each. They are not pooled into a single machine.</p></details>
-      <details><summary>Who can apply?</summary><p>Eligibility details will be announced with the application. Write to the coordinator below if you want to check before then.</p></details>
+      <details><summary>Who can apply?</summary><p>Any student can apply. Choose the track that fits you best when you register.</p></details>
     </div>
   </div>
 </section>
@@ -253,7 +278,7 @@ footer p{margin:0 0 6px;max-width:860px}
   <div class="wrap">
     <div class="kicker" style="color:var(--gold)">Apply</div>
     <h2>Applications 8 to 15 December</h2>
-    <p>Cohort size: 25. Email the programme coordinator to register your interest and get the application details.</p>
+    <p>Open to any student. Cohort size: 25. Email the programme coordinator to register your interest and get the application details.</p>
     <a class="btn" href="mailto:schrista@blr.amity.edu?subject=AI%20Cohort%202027%20application">Email the coordinator</a>
     <dl>
       <dt>Coordinator</dt><dd>Dr. Sharon Christa</dd>
