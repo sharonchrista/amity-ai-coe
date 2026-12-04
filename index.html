@@ -76,6 +76,7 @@ section h2{font-size:clamp(30px,4vw,42px);margin:8px 0 14px}
 .agents{background:var(--cream);border-left:5px solid var(--gold);padding:26px 28px}
 .agents h3{font-size:28px;margin-bottom:10px}
 .agents p{margin:0 0 10px;color:var(--grey)}
+.themegrid{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
 .vl{background:#fff;border:1px solid var(--line);border-top:5px solid var(--navy);padding:26px 28px}
 .vl h3{font-size:28px;margin-bottom:10px}
 .vl p{margin:0 0 10px;color:var(--grey)}
@@ -123,6 +124,7 @@ footer p{margin:0 0 6px;max-width:860px}
  .two{grid-template-columns:1fr;gap:34px}
  .phases{grid-template-columns:1fr}
  .how,.how[style]{grid-template-columns:1fr !important}
+ .themegrid{grid-template-columns:1fr}
  .applygrid{grid-template-columns:1fr}.qrcard{display:none}
  .dates .wrap{grid-template-columns:1fr}
  .dates .d+.d{border-left:0;border-top:3px solid var(--gold);padding-left:0}
@@ -146,6 +148,7 @@ footer p{margin:0 0 6px;max-width:860px}
     <a href="#hardware">Hardware</a>
     <a href="#tracks">Groups</a>
     <a href="#agents">AI Agents</a>
+    <a href="#themes">Themes</a>
     <a href="#plan">12 weeks</a>
     <a href="#earn">Credit</a>
     <a href="#faq">FAQ</a>
@@ -225,17 +228,25 @@ footer p{margin:0 0 6px;max-width:860px}
 </section>
 
 <section id="agents">
-  <div class="wrap two" style="align-items:start">
+  <div class="wrap">
     <div class="agents">
       <div class="kicker">Signature lab</div>
       <h3>AI Agents in Practice</h3>
       <p>Build an AI agent that runs on a local model, then lock it in a sandbox. Watch it get blocked, allow one website, then revoke it.</p>
       <p>You see first-hand why an agent needs boundaries, and how to set them.</p>
     </div>
+  </div>
+</section>
+
+<section id="themes" class="alt">
+  <div class="wrap">
+    <div class="kicker">Across every group</div>
+    <h2>Themes you can build on</h2>
+    <p class="sub">Whichever special interest group you join, your project can draw on any of these themes. The ideas below are examples, not a fixed list.</p>
+    <div class="themegrid">
     <div class="vl">
-      <div class="kicker">Across every group</div>
       <h3>Vision and Language Models</h3>
-      <p>Whichever group you join, your project can use models that understand images and text together, running on the Center hardware.</p>
+      <p>Use models that understand images and text together, running on the Center hardware.</p>
       <ul>
         <li><b>Healthcare:</b> answering questions about medical images, with expert review</li>
         <li><b>Biotechnology:</b> searching microscopy images and lab notes together</li>
@@ -243,7 +254,22 @@ footer p{margin:0 0 6px;max-width:860px}
         <li><b>Cybersecurity:</b> spotting phishing pages from screenshots and text</li>
         <li><b>Geospatial:</b> asking questions about satellite imagery in plain language</li>
       </ul>
-      <p class="foot">Example ideas, not a fixed list.</p>
+          </div>
+    <div class="vl">
+      <h3>Explainable and Responsible AI</h3>
+      <p>Show why a model made its decision, and where it can fail or be unfair.</p>
+      <ul><li><b>Healthcare:</b> highlighting which parts of a scan or record drove a prediction</li><li><b>Cybersecurity:</b> explaining why a file or message was flagged</li><li><b>AgriTech:</b> showing which field conditions drove a crop stress prediction</li></ul>
+    </div>
+    <div class="vl">
+      <h3>Edge Deployment</h3>
+      <p>Take a trained model and make it small and fast enough to run on a small device.</p>
+      <ul><li><b>AgriTech:</b> crop disease detection that works in the field without internet</li><li><b>Healthcare:</b> a screening aid that runs on a handheld device</li><li><b>Cybersecurity:</b> anomaly detection that runs on the device itself</li></ul>
+    </div>
+    <div class="vl">
+      <h3>Foundation Models for Science</h3>
+      <p>Adapt an existing large pretrained model to your field data instead of training one from scratch.</p>
+      <ul><li><b>Geospatial:</b> adapting a satellite imagery model to a local region</li><li><b>AgriTech:</b> estimating crop stress from multispectral imagery</li><li><b>Biotechnology:</b> adapting a cell or protein model to a lab dataset</li></ul>
+    </div>
     </div>
   </div>
 </section>
